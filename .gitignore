@@ -1,0 +1,11 @@
+# 데이터 (대회 규정상 재배포 금지)
+data/
+*.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+.env
